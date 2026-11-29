@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ca.weatherradar/canada-weather",
   "title": "WeatherRadar.ca Canada Weather & Radar",
-  "description": "Live 1 km Canada Doppler weather radar, ECCC alerts, forecasts, Bill 118 logs & climate data",
-  "version": "1.0.0",
+  "description": "Live 1 km Canada Doppler radar, ECCC alerts, AQHI air quality, forecasts, Bill 118 & climate logs",
+  "version": "1.1.0",
   "websiteUrl": "https://weatherradar.ca",
   "repository": {
     "url": "https://github.com/browoz/weatherradar-mcp",
