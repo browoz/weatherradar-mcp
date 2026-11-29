@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ca.weatherradar/canada-weather",
+  "title": "WeatherRadar.ca Canada Weather & Radar",
+  "description": "Public read-only Canadian weather, 1 km Environment Canada Doppler radar, active alerts, Bill 118 historical storm logs, and 1840-2026 climate records.",
+  "version": "1.0.0",
+  "websiteUrl": "https://weatherradar.ca",
+  "repository": {
+    "url": "https://github.com/browoz/weatherradar-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://weatherradar.ca/brand/logo-master.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://weatherradar.ca/mcp"
+    }
+  ]
+}

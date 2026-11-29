@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+*.ed25519
+*.local
+.mcp-publisher*
+node_modules/
+.DS_Store
